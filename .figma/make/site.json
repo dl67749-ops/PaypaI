@@ -1,0 +1,11 @@
+{
+  "title": "pp",
+  "description": "Send and request money securely with PayPal, making it easy for individuals to manage payments and transfer funds online.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
