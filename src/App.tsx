@@ -22,8 +22,8 @@ function Icon({ children, className = '' }: { children: ReactNode; className?: s
 const contacts = [
   { name: 'CrankyADS', initials: 'C', style: 'mint' },
   { name: 'Aniriangelys Gonzales Fe…', initials: 'AG', style: 'blue' },
-  { name: 'Randy Alcantara', initials: 'RA', style: 'photo' },
-  { name: 'Ángel Martínez', initials: 'AM', style: 'navy' },
+  { name: 'Rufi Alcantara', initials: 'RA', style: 'photo' },
+  { name: 'Ángela Martínez', initials: 'AM', style: 'navy' },
 ]
 
 const quickActions = [
@@ -226,7 +226,7 @@ export default function App() {
                 <div className="relative flex justify-between items-end mt-2">
                   <div>
                     <p className="text-[8px] tracking-widest text-gray-500">TITULAR</p>
-                    <p className="font-bold text-sm">FUNDACION AL SAUD</p>
+                    <p className="font-bold text-sm">JASON</p>
                   </div>
                   <p className="font-black italic text-lg">VISA</p>
                 </div>
